@@ -426,6 +426,7 @@
       </div>
 
 
+
       <a class="service-row service-link" href="#tennisPage" onclick="document.getElementById('tennisPage').showModal(); return false;">
         <div class="service-tag">07</div>
         <div class="service-body">
@@ -720,17 +721,21 @@
   @keyframes tennisUp{from{transform:translateY(100%)}}
   #tennisPage .box{max-width:600px;margin:auto;line-height:1.6}
   #tennisPage h2,#tennisPage h3{margin:24px 0 12px}
+  #tennisPage .photo{display:block;width:100%;max-height:360px;object-fit:cover;border-radius:16px;margin-top:16px}
+  #tennisPage .tip{margin-top:20px;padding:16px;border-left:4px solid var(--brass);background:#fff}
   #tennisPage .book{display:block;margin-top:24px;padding:14px;border-radius:999px;background:#25D366;color:#fff;text-align:center;text-decoration:none;font-weight:700}
 </style>
 <dialog id="tennisPage" aria-label="Lawn Tennis Coaching">
   <div class="box">
     <form method="dialog"><button style="background:none;border:0;font:inherit;color:inherit">✕ Close</button></form>
     <h2>Lawn Tennis Coaching</h2>
-    <p>One-on-one tennis lessons in Warri. Learn grip, footwork, serving and match play at your own pace.</p>
+    <img class="photo" src="tennis-photo.jpg" alt="Lawn tennis coaching" onerror="this.remove()">
+    <p style="margin-top:16px">One-on-one tennis lessons in Warri. Learn grip, footwork, serving and match play at your own pace.</p>
     <h3>Coaching fees</h3>
     <p>• Single session (5 hours): <strong>₦10,000</strong></p>
     <p>• Monthly package (12 sessions): <strong>₦35,000</strong></p>
     <p style="margin-top:16px">Court fees are separate from coaching fees unless we agree otherwise. Rates may change.</p>
+    <p class="tip">🎾 <strong>Make your coach smile:</strong> bring your own tennis balls. Wild shots are part of learning, and playing with your own balls helps you practise freely and with confidence.</p>
     <a class="book" href="https://wa.me/2349013440139?text=Hello%20EFEBLESSCO%2C%20I%20would%20like%20to%20book%20a%20tennis%20lesson">Book on WhatsApp</a>
   </div>
 </dialog>
