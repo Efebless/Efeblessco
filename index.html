@@ -342,6 +342,12 @@
 #delivery .features{grid-template-columns:1fr 1fr;gap:40px}}
 #delivery :focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 </style>
+<style id="blue-swim">
+dialog#swimPage{background-color:#075985;color:#fff;background-image:radial-gradient(circle,rgba(255,255,255,.5) 2px,transparent 3px),radial-gradient(circle,rgba(255,255,255,.4) 1px,transparent 2px);background-size:40px 40px,26px 26px;animation:snow 3s linear infinite}
+dialog#swimPage h2,dialog#swimPage h3{color:#bae6fd}
+dialog#swimPage .slot{color:#fff;border-color:#fff}
+@media (prefers-reduced-motion:reduce){dialog#swimPage{animation:none}}
+</style>
 </head>
 <body>
 
@@ -441,7 +447,68 @@
 @keyframes snow{to{background-position:0 40px,0 26px}}
 @media (prefers-reduced-motion:reduce){.snow-pill::after{animation:none}}
 </style>
-<span class="snow-pill">08 · 🏊 Swimming Student · ID No. 236</span>
+<button type="button" class="snow-pill" style="border:0;font-family:inherit;cursor:pointer;margin-top:20px" onclick="document.getElementById('swimPage').showModal()">08 · 🏊 Swimming Student · ID No. 236</button>
+
+<style>
+  #swimPage{width:100%;height:100%;max-width:none;max-height:none;border:0;padding:24px;background:var(--paper);color:var(--ink)}
+  #swimPage .box{max-width:600px;margin:auto;line-height:1.6}
+  #swimPage .close{background:none;border:0;font:inherit;color:inherit;cursor:pointer}
+  #swimPage .slot{margin-top:16px;aspect-ratio:4/3;border:2px dashed #075985;border-radius:16px;overflow:hidden;display:grid;place-items:center;position:relative;color:#075985}
+  #swimPage .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  #swimPage h2,#swimPage h3{margin:24px 0 8px;color:#075985}
+  #swimPage ul{padding-left:20px}
+  #swimPage li{margin-bottom:6px}
+</style>
+
+<dialog id="swimPage" aria-label="Swimming Student">
+  <div class="box">
+    <form method="dialog"><button class="close">✕ Close</button></form>
+    <div class="slot">
+      <span>Photo coming soon</span>
+      <img src="swimming-photo.jpg" alt="EFEBLESSCO swimming" onerror="this.remove()">
+    </div>
+    <h2>Swimming Student</h2>
+    <p>I’m currently learning these swimming styles, water skills and turning techniques to become a more confident and capable swimmer.</p>
+
+    <h3>Competitive strokes</h3>
+    <ul>
+      <li><b>Freestyle:</b> face down, alternating arms with kicking legs.</li>
+      <li><b>Backstroke:</b> on your back, alternating arms with kicking legs.</li>
+      <li><b>Breaststroke:</b> arms sweep together while the legs kick like a frog.</li>
+      <li><b>Butterfly:</b> both arms swing over the water with a dolphin kick.</li>
+    </ul>
+
+    <h3>Other styles</h3>
+    <ul>
+      <li><b>Sidestroke:</b> swimming on your side with a scissor kick.</li>
+      <li><b>Over-arm sidestroke:</b> sidestroke with the top arm swinging above the water.</li>
+      <li><b>Combat sidestroke:</b> a streamlined, low-profile sidestroke used by military swimmers.</li>
+      <li><b>Elementary backstroke:</b> an easy backstroke with arms and legs sweeping together.</li>
+      <li><b>Survival backstroke:</b> a slow, energy-saving backstroke with long glides.</li>
+      <li><b>Old English backstroke:</b> both arms swing overhead together with a frog kick.</li>
+      <li><b>Inverted breaststroke:</b> breaststroke movements done face up.</li>
+      <li><b>Trudgen:</b> front crawl arms with a scissor kick.</li>
+      <li><b>Dog paddle:</b> head up, hands paddling under the water.</li>
+      <li><b>Fish kick:</b> an underwater dolphin kick on your side.</li>
+    </ul>
+
+    <h3>Water skills and sport</h3>
+    <ul>
+      <li><b>Treading water:</b> staying upright and afloat in one spot.</li>
+      <li><b>Finswimming:</b> racing with a monofin or two fins.</li>
+    </ul>
+
+    <h3>Turning techniques</h3>
+    <ul>
+      <li><b>Flip turn:</b> somersaulting at the wall and pushing off with your feet.</li>
+      <li><b>Backstroke flip turn:</b> rolling onto your front, somersaulting and pushing off on your back.</li>
+      <li><b>Open turn:</b> touching the wall, tucking and turning sideways to push off.</li>
+      <li><b>Two-hand touch turn:</b> touching with both hands before turning.</li>
+      <li><b>Crossover turn:</b> rolling over from your back to push off on your front.</li>
+    </ul>
+  </div>
+</dialog>
+
 </div>
 
     <div class="contact-strip">
