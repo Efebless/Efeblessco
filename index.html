@@ -735,7 +735,7 @@
   <div class="box">
     <form method="dialog"><button style="background:none;border:0;font:inherit;color:inherit">✕ Close</button></form>
     <h2>Lawn Tennis Coaching</h2>
-<p class="tennis-tag" style="display:inline-block;margin:6px 0;padding:4px 12px;border:1px solid currentColor;border-radius:999px;font-weight:600">#tennisPage</p>
+<p class="tennis-tag" style="display:inline-block;margin:6px 0;padding:4px 12px;border:1px solid currentColor;border-radius:999px;font-weight:600;overflow-wrap:anywhere">https://efebless.com/#tennisPage</p>
     <img class="photo" src="tennis-photo.jpg" alt="Lawn tennis coaching" onerror="this.remove()">
     <p style="margin-top:16px">One-on-one tennis lessons in Warri. Learn grip, footwork, serving and match play at your own pace.</p>
     <h3>Training Location: Wellington Hotel</h3>
@@ -787,6 +787,10 @@ document.querySelector('#tennisPage a.book').addEventListener('click',function()
   var d=new Date().toLocaleString('en-NG',{timeZone:'Africa/Lagos',dateStyle:'full',timeStyle:'short'});
   this.href='https://wa.me/2349013440139?text='+encodeURIComponent('Hello EFEBLESSCO, I would like to book a tennis lesson. I clicked to book on '+d+'.');
 });
+</script>
+<script class="tennis-link">
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href');if(h==='#tennisPage')setTimeout(function(){history.replaceState(null,'','#tennisPage')},0);else if(h==='#')setTimeout(function(){history.replaceState(null,'',location.pathname)},0)},true);
+addEventListener('load',function(){if(location.hash==='#tennisPage'){var a=document.querySelector('a[href="#tennisPage"]');if(a)a.click()}});
 </script>
 </body>
 </html>
